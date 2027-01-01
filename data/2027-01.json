@@ -1,4 +1,6 @@
 [
 {"date":"2027-01-01","group":"common","word":"curious","pos":"adj","ipa_uk":"/ˈkjʊəriəs/","ipa_us":"/ˈkjʊriəs/","meaning":"tò mò","example":"Children are always curious.","example_vi":"Trẻ em luôn tò mò.","family":[{"word":"curiosity","pos":"n","ipa":"/ˌkjʊriˈɑːsəti/","vi":"sự tò mò"}]},
-{"date":"2027-01-01","group":"common","word":"generous","pos":"adj","ipa_uk":"/ˈdʒenərəs/","ipa_us":"/ˈdʒenərəs/","meaning":"hào phóng","example":"She is very generous.","example_vi":"Cô ấy rất hào phóng.","family":[{"word":"generosity","pos":"n","ipa":"/ˌdʒenəˈrɑːsəti/","vi":"sự hào phóng"}]}
+{"date":"2027-01-01","group":"common","word":"generous","pos":"adj","ipa_uk":"/ˈdʒenərəs/","ipa_us":"/ˈdʒenərəs/","meaning":"hào phóng","example":"She is very generous.","example_vi":"Cô ấy rất hào phóng.","family":[{"word":"generosity","pos":"n","ipa":"/ˌdʒenəˈrɑːsəti/","vi":"sự hào phóng"}]},
+{"date":"2027-01-02","group":"common","word":"curious","pos":"adj","ipa_uk":"/ˈkjʊəriəs/","ipa_us":"/ˈkjʊriəs/","meaning":"tò mò","example":"The boy was curious.","example_vi":"Cậu bé rất tò mò.","family":[{"word":"curiosity","pos":"n","ipa":"/ˌkjʊriˈɒsəti/","vi":"sự tò mò"}]},
+{"date":"2027-01-02","group":"common","word":"generous","pos":"adj","ipa_uk":"/ˈdʒenərəs/","ipa_us":"/ˈdʒenərəs/","meaning":"hào phóng","example":"She was very generous.","example_vi":"Cô ấy rất hào phóng.","family":[{"word":"generosity","pos":"n","ipa":"/ˌdʒenəˈrɒsəti/","vi":"sự hào phóng"}]}
 ]
